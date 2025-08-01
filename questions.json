@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": 1,
+    "question": "What is the main purpose of an informal letter?",
+    "options": [
+      "To apply for a job",
+      "To share personal news with friends/family",
+      "To complain to a company",
+      "To write a news article"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Which greeting is appropriate for an informal letter?",
+    "options": [
+      "Dear Sir/Madam",
+      "Hi Alex,",
+      "To the Manager,",
+      "Respected Principal,"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "Where is the sender’s address written in an informal letter?",
+    "options": [
+      "Bottom of the letter",
+      "After the salutation",
+      "Not included",
+      "Top right corner"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Which closing is suitable for an informal letter?",
+    "options": [
+      "Love,",
+      "Yours faithfully,",
+      "Sincerely,",
+      "Respectfully,"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "What tone should an informal letter have?",
+    "options": [
+      "Strict and formal",
+      "Friendly and conversational",
+      "Angry and loud",
+      "Robotic"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which sentence belongs in an informal letter?",
+    "options": [
+      "Please find attached my resume.",
+      "This is to inform you that...",
+      "Let’s plan a movie night soon!",
+      "The meeting is scheduled for Monday."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "What is the correct order of parts in an informal letter?",
+    "options": [
+      "Body → Date → Greeting → Closing",
+      "Greeting → Date → Body → Closing",
+      "Date → Greeting → Body → Closing",
+      "Closing → Body → Greeting → Date"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Why might someone write an informal letter?",
+    "options": [
+      "To invite a friend to a party",
+      "To request a bank loan",
+      "To write a school report",
+      "To order supplies"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "How should you address your cousin in an informal letter?",
+    "options": [
+      "Dear Mr. Sharma,",
+      "Hey Buddy,",
+      "To the concerned person,",
+      "Dear Esteemed Cousin,"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Which detail is unnecessary in an informal letter?",
+    "options": [
+      "Recipient’s name",
+      "Sender’s signature",
+      "Company logo",
+      "Personal memories"
+    ],
+    "correct": 2
+  }
+]
